@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">potapov_pr31_v1</string>
+    <string name="name">Геометрический калькулятор</string>
+    <string name="reg">Регистрация</string>
+    <string name="pas">Введите пароль</string>
+    <string name="log">Введите логин</string>
+    <string name="choice">Выбор фигуры</string>
+    <string name="choose">Выберите фигуру</string>
+    <string name="data">Введите данные для расчета</string>
+    <string name="count">Выполнить расчет</string>
+    <string name="shapeName">Название выбранной фигуры</string>
+    <string name="res">Результат</string>
+    <string name="inputA">Введите а</string>
+    <string name="inputB">Введите b</string>
+</resources>
